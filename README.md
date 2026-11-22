@@ -1,247 +1,167 @@
-# <div align="center">Hello, I'm Sarthak Joshi!</div>
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=ffffff&center=true&vCenter=true&multiline=true&width=800&height=120&lines=Full+Stack+Developer;Backend+Focused+Developer;Passionate+Code+Craftsman;Problem+Solving+Enthusiast" alt="Typing SVG" />
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Sarthak%20Joshi&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20Backend%20Architect%20%7C%20Problem%20Solver&descSize=18&descAlignY=52" width="100%" alt="Header"/>
+
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Building+scalable+systems+that+matter;Turning+complex+problems+into+elegant+solutions" alt="Typing SVG" />
+
 </div>
 
----
+<br/>
 
-## About Me
+## 🧑‍💻 About Me
+
+<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthak12005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" width="320" alt="Top Languages"/>
 
 Hi, I'm **Sarthak Joshi** — a Full Stack Developer with a strong focus on **backend development, scalable APIs, and system architecture**.
 
-I enjoy building reliable, secure, and high-performance applications while continuously improving my problem-solving and engineering skills.
+I enjoy building reliable, secure, and high-performance applications while continuously sharpening my engineering skills.
 
-### What I'm currently focusing on:
+**Currently working with:**
 
-* MERN Stack & Next.js
-* Node.js & NestJS
-* API Architecture & Microservices
-* PostgreSQL & MongoDB
-* Redis, BullMQ & Background Jobs
-* Cloud Deployment
-* WebSockets & Real-time Systems
-* DevOps & CI/CD
-* Data Structures & Algorithms
+- 🔧 Node.js, NestJS & Express
+- ⚛️ React, Next.js & TypeScript
+- 🗄️ PostgreSQL, MongoDB & Redis
+- 📡 WebSockets, BullMQ & Real-time Systems
+- ☁️ AWS, Docker & Kubernetes
+- 🔁 CI/CD, GitHub Actions & DevOps
+- 🧠 Data Structures & Algorithms
 
-I'm always excited to collaborate, explore new technologies, and build things that solve real-world problems.
+<br clear="both"/>
 
 ---
 
-## Tech Arsenal
+## ⚡ Tech Stack
 
 <div align="center">
 
-### Frontend Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind,bootstrap,figma" alt="Frontend Skills" />
-</p>
-
-### Backend Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,redis,kafka,python,java,spring" alt="Backend Skills" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" alt="Database Skills" />
-</p>
-
-### Cloud & Hosting
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,vercel,netlify,firebase" alt="Cloud Skills" />
-</p>
-
-### DevOps & Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,gitlab" alt="DevOps Skills" />
-</p>
-
-### CI/CD & Automation
-
-<p>
-  <img src="https://skillicons.dev/icons?i=githubactions,gitlab,jenkins" alt="CI/CD Skills" />
-</p>
-
-### Tools & Productivity
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Tools Skills" />
-</p>
-
-</div>
-
----
-
-## Featured Projects
-
-<table align="center">
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Description</th>
-      <th>Tech Stack</th>
-      <th>Stars</th>
-      <th>Forks</th>
-      <th>Repository</th>
-    </tr>
-  </thead>
-
-  <tbody>
-    <tr>
-      <td>
-        <a href="https://github.com/sarthak12005/PlASHOE">
-          <img src="https://img.shields.io/badge/PlASHOE-E--commerce-ff6b6b?style=for-the-badge&logo=shopify&logoColor=white" alt="PlASHOE"/>
-        </a>
-      </td>
-
-```
-  <td>Complete e-commerce platform for shoes</td>
-
-  <td>
-    <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
-    <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white"/>
-    <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
-  </td>
-
-  <td>
-    <img src="https://img.shields.io/github/stars/sarthak12005/PlASHOE?style=social"/>
-  </td>
-
-  <td>
-    <img src="https://img.shields.io/github/forks/sarthak12005/PlASHOE?style=social"/>
-  </td>
-
-  <td>
-    <a href="https://github.com/sarthak12005/PlASHOE">View Repository</a>
-  </td>
-</tr>
-
-<tr>
-  <td>
-    <a href="https://github.com/sarthak12005/codecollab">
-      <img src="https://img.shields.io/badge/CodeCollab-Collaboration-4ecdc4?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="CodeCollab"/>
-    </a>
-  </td>
-
-  <td>Real-time code collaboration platform</td>
-
-  <td>
-    <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
-    <img src="https://img.shields.io/badge/Socket.io-010101?style=flat&logo=socket.io&logoColor=white"/>
-    <img src="https://img.shields.io/badge/WebRTC-333333?style=flat&logo=webrtc&logoColor=white"/>
-  </td>
-
-  <td>
-    <img src="https://img.shields.io/github/stars/sarthak12005/codecollab?style=social"/>
-  </td>
-
-  <td>
-    <img src="https://img.shields.io/github/forks/sarthak12005/codecollab?style=social"/>
-  </td>
-
-  <td>
-    <a href="https://github.com/sarthak12005/codecollab">View Repository</a>
-  </td>
-</tr>
-
-<tr>
-  <td>
-    <a href="https://github.com/sarthak12005/streamify">
-      <img src="https://img.shields.io/badge/Streamify-Video%20Chat-ff7675?style=for-the-badge&logo=youtube&logoColor=white" alt="Streamify"/>
-    </a>
-  </td>
-
-  <td>Video streaming and chat application</td>
-
-  <td>
-    <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
-    <img src="https://img.shields.io/badge/Stream-005FFF?style=flat&logo=stream&logoColor=white"/>
-    <img src="https://img.shields.io/badge/WebRTC-333333?style=flat&logo=webrtc&logoColor=white"/>
-  </td>
-
-  <td>
-    <img src="https://img.shields.io/github/stars/sarthak12005/streamify?style=social"/>
-  </td>
-
-  <td>
-    <img src="https://img.shields.io/github/forks/sarthak12005/streamify?style=social"/>
-  </td>
-
-  <td>
-    <a href="https://github.com/sarthak12005/streamify">View Repository</a>
-  </td>
-</tr>
-```
-
-  </tbody>
+<table>
+  <tr>
+    <td align="center" width="140"><b>Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind,bootstrap,figma" alt="Frontend"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><b>Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,redis,kafka,python,java,spring" alt="Backend"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><b>Databases</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" alt="Databases"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><b>Cloud & DevOps</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,vercel,netlify,firebase" alt="Cloud & DevOps"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><b>CI/CD & Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=githubactions,gitlab,jenkins,git,github,vscode,postman" alt="CI/CD & Tools"/>
+    </td>
+  </tr>
 </table>
 
+</div>
+
 ---
 
-## GitHub Analytics
+## 🚀 Featured Projects
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=sarthak12005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+<a href="https://github.com/sarthak12005/PlASHOE">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthak12005&repo=PlASHOE&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="PlASHOE" />
+</a>
+<a href="https://github.com/sarthak12005/codecollab">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthak12005&repo=codecollab&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="CodeCollab" />
+</a>
+<a href="https://github.com/sarthak12005/streamify">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthak12005&repo=streamify&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Streamify" />
+</a>
+
+</div>
+
+<details>
+<summary><b>📋 Project Details</b></summary>
+<br/>
+
+| Project | Description | Tech Stack |
+|---------|-------------|------------|
+| **[PlASHOE](https://github.com/sarthak12005/PlASHOE)** | Complete e-commerce platform for shoes | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) |
+| **[CodeCollab](https://github.com/sarthak12005/codecollab)** | Real-time code collaboration platform | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat&logo=socket.io&logoColor=white) ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat&logo=webrtc&logoColor=white) |
+| **[Streamify](https://github.com/sarthak12005/streamify)** | Video streaming and chat application | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Stream](https://img.shields.io/badge/Stream-005FFF?style=flat&logo=stream&logoColor=white) ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat&logo=webrtc&logoColor=white) |
+
+</details>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=sarthak12005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&icon_color=70a5fd&title_color=70a5fd&text_color=c9d1d9" width="49%" alt="GitHub Stats"/>
+  <img src="https://streak-stats.demolab.com/?user=sarthak12005&theme=tokyonight&hide_border=true&background=0d1117&stroke=70a5fd&ring=70a5fd&fire=bf91f3&currStreakLabel=70a5fd" width="49%" alt="GitHub Streak"/>
 
   <br/>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthak12005&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-  <br/>
-
-  <img src="https://streak-stats.demolab.com/?user=sarthak12005&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-  <br/>
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarthak12005&bg_color=1a1b27&color=38bdae&line=70a5fd&point=bf91f3&area=true&hide_border=true" alt="Contribution Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarthak12005&bg_color=0d1117&color=70a5fd&line=bf91f3&point=70a5fd&area=true&hide_border=true&area_color=1a1b4080" width="98%" alt="Contribution Graph"/>
 
 </div>
 
 ---
 
-## GitHub Trophies
+## 🏆 GitHub Trophies
 
 <div align="center">
 
-  <img src="https://github-profile-trophy.vercel.app/?username=sarthak12005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=sarthak12005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies"/>
 
 </div>
 
 ---
 
-## Connect With Me
+## 🐍 Contribution Snake
 
 <div align="center">
 
-  <p>
-    <a href="https://github.com/sarthak12005">
-      <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-    </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarthak12005/sarthak12005/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sarthak12005/sarthak12005/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/sarthak12005/sarthak12005/output/github-snake-dark.svg" width="100%" />
+  </picture>
 
-```
-<a href="https://www.linkedin.com/in/sarthakjoshi1535">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+</div>
 
-<a href="mailto:sarthakjoshi12005@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
+> 💡 *To enable the snake animation, add the [snk workflow](https://github.com/Platane/snk) to your profile repo's GitHub Actions.*
 
-<a href="https://saarthak.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-```
+---
 
-  </p>
+## 🤝 Connect With Me
 
-  <img src="https://komarev.com/ghpvc/?username=sarthak12005&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+<div align="center">
+
+  <a href="https://github.com/sarthak12005">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/sarthakjoshi1535">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:sarthakjoshi12005@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://saarthak.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+
+  <br/><br/>
+
+  <img src="https://komarev.com/ghpvc/?username=sarthak12005&label=Profile%20Views&color=70a5fd&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
@@ -249,6 +169,8 @@ I'm always excited to collaborate, explore new technologies, and build things th
 
 <div align="center">
 
-### "Code. Learn. Build. Repeat."
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Footer"/>
+
+  **"Code. Learn. Build. Repeat."**
 
 </div>
