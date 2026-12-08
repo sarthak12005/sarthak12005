@@ -75,15 +75,29 @@ I enjoy building reliable, secure, and high-performance applications while conti
 
 <div align="center">
 
-<a href="https://github.com/sarthak12005/PlASHOE">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthak12005&repo=PlASHOE&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="PlASHOE" />
-</a>
-<a href="https://github.com/sarthak12005/codecollab">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthak12005&repo=codecollab&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="CodeCollab" />
-</a>
-<a href="https://github.com/sarthak12005/streamify">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthak12005&repo=streamify&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Streamify" />
-</a>
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <b>Mangalam Everyday</b><br/><br/>
+      <img src="./public/images/manglam-everyday-home-page.png" alt="Mangalam Everyday" width="100%" /><br/><br/>
+      <sub>B2B factory procurement portal connecting buyers with verified Indian manufacturers, tiered MOQ slabs, and custom quotes.</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/sarthak12005/codecollab"><b>CodeCollab</b></a><br/><br/>
+      <a href="https://github.com/sarthak12005/codecollab">
+        <img src="./public/images/code-collab-home-page.png" alt="CodeCollab" width="100%" />
+      </a><br/><br/>
+      <sub>Real-time code collaboration platform with live rooms, Socket.io, and WebRTC.</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/sarthak12005/PlASHOE"><b>PlASHOE</b></a><br/><br/>
+      <a href="https://github.com/sarthak12005/PlASHOE">
+        <img src="./public/images/plashoe-shop-home-page.png" alt="PlASHOE" width="100%" />
+      </a><br/><br/>
+      <sub>Full-stack e-commerce platform for footwear built with React, Node.js, and MongoDB.</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
 
@@ -93,8 +107,9 @@ I enjoy building reliable, secure, and high-performance applications while conti
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
-| **[PlASHOE](https://github.com/sarthak12005/PlASHOE)** | Complete e-commerce platform for shoes | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) |
+| **Mangalam Everyday** | B2B factory procurement & custom quote portal | B2B Portal, Catalog & Quote Workflow |
 | **[CodeCollab](https://github.com/sarthak12005/codecollab)** | Real-time code collaboration platform | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat&logo=socket.io&logoColor=white) ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat&logo=webrtc&logoColor=white) |
+| **[PlASHOE](https://github.com/sarthak12005/PlASHOE)** | Complete e-commerce platform for shoes | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) |
 | **[Streamify](https://github.com/sarthak12005/streamify)** | Video streaming and chat application | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Stream](https://img.shields.io/badge/Stream-005FFF?style=flat&logo=stream&logoColor=white) ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat&logo=webrtc&logoColor=white) |
 
 </details>
@@ -137,8 +152,6 @@ I enjoy building reliable, secure, and high-performance applications while conti
   </picture>
 
 </div>
-
-> 💡 *To enable the snake animation, add the [snk workflow](https://github.com/Platane/snk) to your profile repo's GitHub Actions.*
 
 ---
 
