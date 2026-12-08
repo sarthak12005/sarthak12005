@@ -127,7 +127,7 @@ I enjoy building reliable, secure, and high-performance applications while conti
 
   <br/>
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarthak12005&bg_color=0d1117&color=70a5fd&line=bf91f3&point=70a5fd&area=true&hide_border=true&area_color=1a1b4080" width="98%" alt="Contribution Graph"/>
+  <img src="./profile/activity-graph.svg" width="98%" alt="Contribution Graph"/>
 
 </div>
 
@@ -137,7 +137,7 @@ I enjoy building reliable, secure, and high-performance applications while conti
 
 <div align="center">
 
-  <img src="https://github-profile-trophy.vercel.app/?username=sarthak12005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies"/>
+  <img src="./profile/trophies.svg" alt="GitHub Trophies"/>
 
 </div>
 
