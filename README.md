@@ -78,8 +78,10 @@ I enjoy building reliable, secure, and high-performance applications while conti
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <b>Mangalam Everyday</b><br/><br/>
-      <img src="./public/images/manglam-everyday-home-page.png" alt="Mangalam Everyday" width="100%" /><br/><br/>
+      <a href="https://dev-mangalameveryday.vercel.app/"><b>Mangalam Everyday</b></a><br/><br/>
+      <a href="https://dev-mangalameveryday.vercel.app/">
+        <img src="./public/images/manglam-everyday-home-page.png" alt="Mangalam Everyday" width="100%" />
+      </a><br/><br/>
       <sub>B2B factory procurement portal connecting buyers with verified Indian manufacturers, tiered MOQ slabs, and custom quotes.</sub>
     </td>
     <td width="33%" align="center" valign="top">
@@ -107,7 +109,7 @@ I enjoy building reliable, secure, and high-performance applications while conti
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
-| **Mangalam Everyday** | B2B factory procurement & custom quote portal | B2B Portal, Catalog & Quote Workflow |
+| **[Mangalam Everyday](https://dev-mangalameveryday.vercel.app/)** | B2B factory procurement & custom quote portal | B2B Portal, Catalog & Quote Workflow |
 | **[CodeCollab](https://github.com/sarthak12005/codecollab)** | Real-time code collaboration platform | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat&logo=socket.io&logoColor=white) ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat&logo=webrtc&logoColor=white) |
 | **[PlASHOE](https://github.com/sarthak12005/PlASHOE)** | Complete e-commerce platform for shoes | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) |
 | **[Streamify](https://github.com/sarthak12005/streamify)** | Video streaming and chat application | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Stream](https://img.shields.io/badge/Stream-005FFF?style=flat&logo=stream&logoColor=white) ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat&logo=webrtc&logoColor=white) |
