@@ -10,7 +10,7 @@
 
 ## 🧑‍💻 About Me
 
-<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthak12005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" width="320" alt="Top Languages"/>
+<img align="right" src="./profile/top-langs.svg" width="320" alt="Top Languages"/>
 
 Hi, I'm **Sarthak Joshi** — a Full Stack Developer with a strong focus on **backend development, scalable APIs, and system architecture**.
 
@@ -122,7 +122,7 @@ I enjoy building reliable, secure, and high-performance applications while conti
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=sarthak12005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&icon_color=70a5fd&title_color=70a5fd&text_color=c9d1d9" width="49%" alt="GitHub Stats"/>
+  <img src="./profile/stats.svg" width="49%" alt="GitHub Stats"/>
   <img src="https://streak-stats.demolab.com/?user=sarthak12005&theme=tokyonight&hide_border=true&background=0d1117&stroke=70a5fd&ring=70a5fd&fire=bf91f3&currStreakLabel=70a5fd" width="49%" alt="GitHub Streak"/>
 
   <br/>
@@ -152,6 +152,21 @@ I enjoy building reliable, secure, and high-performance applications while conti
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sarthak12005/sarthak12005/output/github-snake.svg" />
     <img alt="github-snake" src="https://raw.githubusercontent.com/sarthak12005/sarthak12005/output/github-snake-dark.svg" width="100%" />
   </picture>
+
+</div>
+
+---
+
+## 📄 Resume
+
+<div align="center">
+
+  <a href="./public/resume/Sarthak_Joshi_Backend_Developer_Resume_Dec_2026.pdf">
+    <img src="https://img.shields.io/badge/View%20Resume-70a5fd?style=for-the-badge&logo=readthedocs&logoColor=white" alt="View Resume"/>
+  </a>
+  <a href="https://github.com/sarthak12005/sarthak12005/raw/main/public/resume/Sarthak_Joshi_Backend_Developer_Resume_Dec_2026.pdf">
+    <img src="https://img.shields.io/badge/Download%20PDF-1f2328?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume PDF"/>
+  </a>
 
 </div>
 
